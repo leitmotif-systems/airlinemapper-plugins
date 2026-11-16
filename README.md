@@ -12,14 +12,14 @@ The plugin adds:
 Claude Code:
 
 ```
-claude plugin marketplace add lucasiragusa/airlinemapper-plugins
+claude plugin marketplace add leitmotif-systems/airlinemapper-plugins
 claude plugin install airlinemapper@airlinemapper
 ```
 
 Codex:
 
 ```
-codex plugin marketplace add lucasiragusa/airlinemapper-plugins
+codex plugin marketplace add leitmotif-systems/airlinemapper-plugins
 codex plugin add airlinemapper@airlinemapper
 ```
 
