@@ -1,0 +1,15 @@
+{
+  "name": "airlinemapper",
+  "owner": {
+    "name": "airlinemapper",
+    "url": "https://www.airlinemapper.com"
+  },
+  "plugins": [
+    {
+      "name": "airlinemapper",
+      "source": "./plugins/airlinemapper",
+      "description": "Draw publication-quality airline route maps from a list of routes."
+    }
+  ],
+  "description": "Official airlinemapper plugins: airline route maps for Claude Code."
+}

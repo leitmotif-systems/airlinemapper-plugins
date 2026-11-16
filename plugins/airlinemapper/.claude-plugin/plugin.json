@@ -1,0 +1,20 @@
+{
+  "name": "airlinemapper",
+  "version": "1.0.0",
+  "description": "Draw publication-quality airline route maps: route networks, new-route announcements, range circles, exports to PNG, PDF, SVG and PowerPoint.",
+  "author": {
+    "name": "airlinemapper",
+    "url": "https://www.airlinemapper.com"
+  },
+  "homepage": "https://www.airlinemapper.com/agents",
+  "repository": "https://github.com/lucasiragusa/airlinemapper-plugins",
+  "keywords": [
+    "airline",
+    "aviation",
+    "route-map",
+    "maps",
+    "flights"
+  ],
+  "license": "MIT",
+  "privacyPolicyUrl": "https://www.airlinemapper.com/privacy"
+}

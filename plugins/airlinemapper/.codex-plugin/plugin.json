@@ -1,0 +1,40 @@
+{
+  "name": "airlinemapper",
+  "version": "1.0.0",
+  "description": "Draw publication-quality airline route maps: route networks, new-route announcements, range circles, exports to PNG, PDF, SVG and PowerPoint.",
+  "author": {
+    "name": "airlinemapper",
+    "url": "https://www.airlinemapper.com"
+  },
+  "homepage": "https://www.airlinemapper.com/agents",
+  "repository": "https://github.com/lucasiragusa/airlinemapper-plugins",
+  "keywords": [
+    "airline",
+    "aviation",
+    "route-map",
+    "maps",
+    "flights"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "airlinemapper",
+    "shortDescription": "Publication-quality airline route maps",
+    "longDescription": "Describe a route network and get a publication-quality map: one route per line with IATA codes, styling, projections, legends and range circles. Each map opens in the airlinemapper editor, and exports go to PNG, JPEG, PDF, SVG or PowerPoint.",
+    "developerName": "airlinemapper",
+    "category": "Design",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://www.airlinemapper.com",
+    "privacyPolicyURL": "https://www.airlinemapper.com/privacy",
+    "termsOfServiceURL": "https://www.airlinemapper.com/terms",
+    "defaultPrompt": [
+      "Draw a route map of Emirates' flights from Dubai to Europe"
+    ],
+    "logo": "./assets/logo.png",
+    "screenshots": []
+  },
+  "license": "MIT"
+}

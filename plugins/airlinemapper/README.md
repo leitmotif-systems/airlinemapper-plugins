@@ -1,0 +1,35 @@
+# airlinemapper
+
+Draw publication-quality airline route maps from Claude Code or Codex. Describe a network, or paste routes like `LHR-JFK`, and get a map you can refine, open in the airlinemapper editor, or export to PNG, JPEG, PDF, SVG or PowerPoint.
+
+The plugin adds:
+
+- **The airlinemapper connector** (`https://www.airlinemapper.com/api/mcp`): tools to search airports, draw and update maps, measure routes and export files.
+- **The `airline-route-maps` skill**: tells the agent how to use those tools well.
+
+## Install
+
+Claude Code:
+
+```
+claude plugin marketplace add lucasiragusa/airlinemapper-plugins
+claude plugin install airlinemapper@airlinemapper
+```
+
+Codex:
+
+```
+codex plugin marketplace add lucasiragusa/airlinemapper-plugins
+codex plugin add airlinemapper@airlinemapper
+```
+
+## Sign in
+
+Maps work without an account, with a watermark and shared free limits. To use your own airlinemapper plan, sign in when your agent asks, or ask it to run `connect_account`.
+
+## Links
+
+- Website: https://www.airlinemapper.com/agents
+- Privacy: https://www.airlinemapper.com/privacy
+- Terms: https://www.airlinemapper.com/terms
+- Support: open an issue in this repository
