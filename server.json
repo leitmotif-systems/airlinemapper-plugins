@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.airlinemapper/mcp",
+  "title": "airlinemapper",
+  "description": "Publication-quality airline route maps from IATA routes, with PNG, PDF, SVG and PowerPoint export.",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.airlinemapper.com/agents",
+  "repository": {
+    "url": "https://github.com/leitmotif-systems/airlinemapper-plugins",
+    "source": "github",
+    "id": "1475946690"
+  },
+  "icons": [
+    {
+      "src": "https://www.airlinemapper.com/logo512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.airlinemapper.com/api/mcp"
+    }
+  ]
+}
