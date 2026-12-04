@@ -75,3 +75,7 @@ completed individual or business verification, in a project without EU data resi
 
 `plugins/airlinemapper/.claude-plugin/plugin.json` and `.codex-plugin/plugin.json` share
 `name`, `version` and `description`. Change them together.
+
+Keep images and fonts out of `plugins/airlinemapper`. The Anthropic directory's automated policy
+check refuses a plugin with images it can't check, and neither client needs one: the listing icon
+comes from the connector listing in the Anthropic portal and is uploaded in OpenAI's portal.
