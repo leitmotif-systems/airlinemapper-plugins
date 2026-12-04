@@ -1,0 +1,51 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/teams/v1.30/MicrosoftTeams.schema.json",
+  "manifestVersion": "1.30",
+  "version": "1.0.0",
+  "id": "658bac94-7bc7-4495-8ffa-288acaa8d084",
+  "developer": {
+    "name": "Leitmotif Systems LLC",
+    "websiteUrl": "https://www.airlinemapper.com",
+    "privacyUrl": "https://www.airlinemapper.com/privacy",
+    "termsOfUseUrl": "https://www.airlinemapper.com/terms",
+    "contactInfo": {
+      "defaultSupport": {
+        "emailsForEmailSupport": [
+          "contact@airlinemapper.com"
+        ]
+      }
+    }
+  },
+  "name": {
+    "short": "airlinemapper",
+    "full": "airlinemapper airline route maps"
+  },
+  "description": {
+    "short": "Publication-quality airline route maps from a list of routes.",
+    "full": "Draw publication-quality airline route maps. Give your agent routes as IATA pairs such as LHR-JFK, or describe a network, and airlinemapper draws the map with labels, styling, projections, legends and range circles. Each map links to the airlinemapper editor for fine-tuning, and exports to PNG, JPEG, PDF, SVG or PowerPoint. Airport search, coordinates, route distances and connection circuity are included. Sign in with your airlinemapper account to draw with your plan's features."
+  },
+  "agentConnectors": [
+    {
+      "id": "airlinemapper",
+      "displayName": "airlinemapper",
+      "description": "Search airports, draw and update airline route maps, measure routes, and export maps to PNG, JPEG, PDF, SVG or PowerPoint.",
+      "toolSource": {
+        "remoteMcpServer": {
+          "mcpServerUrl": "https://www.airlinemapper.com/api/mcp",
+          "mcpToolDescription": {
+            "file": "mcptools.json"
+          },
+          "authorization": {
+            "type": "AzureKeyVault",
+            "referenceId": "https://REPLACE-WITH-YOUR-KEYVAULT.vault.azure.net/"
+          }
+        }
+      }
+    }
+  ],
+  "icons": {
+    "outline": "Outline.png",
+    "color": "Color.png"
+  },
+  "accentColor": "#2C4858"
+}

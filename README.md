@@ -27,6 +27,8 @@ Claude (desktop and web), ChatGPT and other MCP clients: add the server URL `htt
 
 The server is also published to the official MCP Registry as `com.airlinemapper/mcp` (see [`server.json`](server.json)).
 
+Microsoft Copilot Studio and Microsoft 365 Copilot: see [microsoft/](microsoft/README.md).
+
 ## Sign in
 
 Maps work without an account, with a watermark and shared free limits. To use your own airlinemapper plan, sign in when your agent asks, or ask it to run `connect_account`.

@@ -1,0 +1,45 @@
+{
+  "properties": {
+    "connectionParameters": {
+      "token": {
+        "type": "oauthSetting",
+        "oAuthSettings": {
+          "identityProvider": "oauth2",
+          "clientId": "REPLACE_WITH_CLIENT_ID",
+          "scopes": [
+            "maps templates exports"
+          ],
+          "redirectMode": "GlobalPerConnector",
+          "redirectUrl": "https://global.consent.azure-apim.net/redirect",
+          "properties": {
+            "IsFirstParty": "False",
+            "IsOnbehalfofLoginSupported": false
+          },
+          "customParameters": {
+            "authorizationUrl": {
+              "value": "https://www.airlinemapper.com/oauth/authorize"
+            },
+            "tokenUrl": {
+              "value": "https://www.airlinemapper.com/api/oauth/token"
+            },
+            "refreshUrl": {
+              "value": "https://www.airlinemapper.com/api/oauth/token"
+            }
+          }
+        },
+        "uiDefinition": {
+          "displayName": "Login",
+          "description": "Sign in with your airlinemapper account.",
+          "tooltip": "Provide your airlinemapper sign-in.",
+          "constraints": {
+            "required": "true"
+          }
+        }
+      }
+    },
+    "iconBrandColor": "#2C4858",
+    "capabilities": [],
+    "publisher": "Leitmotif Systems LLC",
+    "stackOwner": "Leitmotif Systems LLC"
+  }
+}
