@@ -1,10 +1,11 @@
 {
   "name": "airlinemapper",
-  "version": "1.0.0",
+  "displayName": "airlinemapper",
+  "version": "1.0.1",
   "description": "Draw publication-quality airline route maps: route networks, new-route announcements, range circles, exports to PNG, PDF, SVG and PowerPoint.",
   "author": {
-    "name": "airlinemapper",
-    "url": "https://www.airlinemapper.com"
+    "name": "Leitmotif Systems",
+    "url": "https://leitmotif.systems"
   },
   "homepage": "https://www.airlinemapper.com/agents",
   "repository": "https://github.com/leitmotif-systems/airlinemapper-plugins",
@@ -16,5 +17,8 @@
     "flights"
   ],
   "license": "MIT",
-  "privacyPolicyUrl": "https://www.airlinemapper.com/privacy"
+  "privacyPolicyUrl": "https://www.airlinemapper.com/privacy",
+  "documentationUrl": "https://www.airlinemapper.com/agents",
+  "supportUrl": "https://github.com/leitmotif-systems/airlinemapper-plugins/issues",
+  "termsOfServiceUrl": "https://www.airlinemapper.com/terms"
 }

@@ -23,6 +23,10 @@ codex plugin marketplace add leitmotif-systems/airlinemapper-plugins
 codex plugin add airlinemapper@airlinemapper
 ```
 
+Claude (desktop and web), ChatGPT and other MCP clients: add the server URL `https://www.airlinemapper.com/api/mcp` as a custom connector. Step-by-step setup for each client is at https://www.airlinemapper.com/agents.
+
+The server is also published to the official MCP Registry as `com.airlinemapper/mcp` (see [`server.json`](server.json)).
+
 Microsoft Copilot Studio and Microsoft 365 Copilot: see [microsoft/](microsoft/README.md).
 
 ## Sign in
@@ -35,3 +39,4 @@ Maps work without an account, with a watermark and shared free limits. To use yo
 - Privacy: https://www.airlinemapper.com/privacy
 - Terms: https://www.airlinemapper.com/terms
 - Support: open an issue in this repository
+- Maintainers: [publishing to directories](PUBLISHING.md)
