@@ -19,6 +19,6 @@
   "license": "MIT",
   "privacyPolicyUrl": "https://www.airlinemapper.com/privacy",
   "documentationUrl": "https://www.airlinemapper.com/agents",
-  "supportUrl": "mailto:contact@airlinemapper.com",
+  "supportUrl": "https://github.com/leitmotif-systems/airlinemapper-plugins/issues",
   "termsOfServiceUrl": "https://www.airlinemapper.com/terms"
 }
