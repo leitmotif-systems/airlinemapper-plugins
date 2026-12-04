@@ -28,12 +28,14 @@
       "Write"
     ],
     "websiteURL": "https://www.airlinemapper.com",
+    "supportURL": "https://github.com/leitmotif-systems/airlinemapper-plugins/issues",
     "privacyPolicyURL": "https://www.airlinemapper.com/privacy",
     "termsOfServiceURL": "https://www.airlinemapper.com/terms",
     "defaultPrompt": [
       "Draw a route map of Emirates' flights from Dubai to Europe"
     ],
     "logo": "./assets/logo.png",
+    "composerIcon": "./assets/logo.png",
     "screenshots": []
   },
   "license": "MIT"
