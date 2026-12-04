@@ -23,6 +23,8 @@ codex plugin marketplace add leitmotif-systems/airlinemapper-plugins
 codex plugin add airlinemapper@airlinemapper
 ```
 
+Microsoft Copilot Studio and Microsoft 365 Copilot: see [microsoft/](microsoft/README.md).
+
 ## Sign in
 
 Maps work without an account, with a watermark and shared free limits. To use your own airlinemapper plan, sign in when your agent asks, or ask it to run `connect_account`.

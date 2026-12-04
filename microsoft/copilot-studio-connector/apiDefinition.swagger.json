@@ -1,0 +1,71 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "airlinemapper",
+    "description": "Draw publication-quality airline route maps from a list of routes, measure routes, search airports, and export maps to PNG, JPEG, PDF, SVG or PowerPoint.",
+    "version": "1.0.0",
+    "contact": {
+      "name": "airlinemapper support",
+      "url": "https://www.airlinemapper.com/agents",
+      "email": "support@airlinemapper.com"
+    }
+  },
+  "host": "www.airlinemapper.com",
+  "basePath": "/api",
+  "schemes": [
+    "https"
+  ],
+  "consumes": [],
+  "produces": [],
+  "paths": {
+    "/mcp": {
+      "post": {
+        "summary": "airlinemapper route maps",
+        "description": "Search airports, draw and update airline route maps, measure routes, and export maps.",
+        "x-ms-agentic-protocol": "mcp-streamable-1.0",
+        "operationId": "InvokeMCP",
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    }
+  },
+  "definitions": {},
+  "parameters": {},
+  "responses": {},
+  "securityDefinitions": {
+    "oauth2-auth": {
+      "type": "oauth2",
+      "flow": "accessCode",
+      "authorizationUrl": "https://www.airlinemapper.com/oauth/authorize",
+      "tokenUrl": "https://www.airlinemapper.com/api/oauth/token",
+      "scopes": {
+        "maps templates exports": "Create and edit maps, use your map templates, export maps"
+      }
+    }
+  },
+  "security": [
+    {
+      "oauth2-auth": [
+        "maps templates exports"
+      ]
+    }
+  ],
+  "tags": [],
+  "x-ms-connector-metadata": [
+    {
+      "propertyName": "Website",
+      "propertyValue": "https://www.airlinemapper.com"
+    },
+    {
+      "propertyName": "Privacy policy",
+      "propertyValue": "https://www.airlinemapper.com/privacy"
+    },
+    {
+      "propertyName": "Categories",
+      "propertyValue": "Data;Productivity"
+    }
+  ]
+}
