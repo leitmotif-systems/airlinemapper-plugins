@@ -40,4 +40,4 @@ Ask the agent, for example: "Draw a route map of Emirates' flights from Dubai to
 
 ## Support
 
-support@airlinemapper.com
+contact@airlinemapper.com
