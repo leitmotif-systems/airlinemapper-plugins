@@ -36,8 +36,8 @@
             "file": "mcptools.json"
           },
           "authorization": {
-            "type": "DynamicClientRegistration",
-            "referenceId": "REPLACE-WITH-DCR-REFERENCE-ID"
+            "type": "OAuthPluginVault",
+            "referenceId": "REPLACE-WITH-OAUTH-REGISTRATION-ID"
           }
         }
       }
