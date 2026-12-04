@@ -1,6 +1,6 @@
 {
   "name": "airlinemapper",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Draw publication-quality airline route maps: route networks, new-route announcements, range circles, exports to PNG, PDF, SVG and PowerPoint.",
   "author": {
     "name": "airlinemapper",
@@ -34,8 +34,6 @@
     "defaultPrompt": [
       "Draw a route map of Emirates' flights from Dubai to Europe"
     ],
-    "logo": "./assets/logo.png",
-    "composerIcon": "./assets/logo.png",
     "screenshots": []
   },
   "license": "MIT"
