@@ -18,6 +18,10 @@ Copilot Studio needs generative orchestration turned on (the default for new age
 
 Microsoft 365 Copilot agents built with the Microsoft 365 Agents Toolkit can use the same URL: **Add an Action**, **Start with an MCP Server**, authentication **OAuth (with dynamic registration)**.
 
+## Getting listed in the Microsoft 365 Copilot store
+
+[`m365-store/`](m365-store) is the app package for the Microsoft 365 and Copilot store. This is the listing that people in Microsoft 365 Copilot and Teams see, which matters for organizations that only allow store apps. It signs in with dynamic client registration, so it needs no keys. Its README covers the steps before upload and the review.
+
 ## Getting listed: Microsoft MCP server certification
 
 Certified MCP servers appear in Copilot Studio's tool catalog and Microsoft Foundry for every organization, with publisher attribution, so customers pick airlinemapper from a list instead of typing a URL.
